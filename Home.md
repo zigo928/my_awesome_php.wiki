@@ -5,3 +5,4 @@
 * [火丁笔记](https://huoding.com)
 ## 文章
 * [Nginx and PHP-FPM Configuration and Optimizing Tips and Tricks](https://www.if-not-true-then-false.com/2011/nginx-and-php-fpm-configuration-and-optimizing-tips-and-tricks/)
+* [Nginx Caching](https://serversforhackers.com/nginx-caching)
