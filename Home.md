@@ -1,5 +1,7 @@
 # 工作中使用的很好的网站或者收藏
-## nginx
+## 网站
 * [Tweaked.io making your servers fly](https://tweaked.io/)
 * [Servers For Hacks](https://serversforhackers.com)
 * [火丁笔记](https://huoding.com)
+## 文章
+* [Nginx and PHP-FPM Configuration and Optimizing Tips and Tricks](https://www.if-not-true-then-false.com/2011/nginx-and-php-fpm-configuration-and-optimizing-tips-and-tricks/)
