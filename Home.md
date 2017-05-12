@@ -6,3 +6,4 @@
 ## 文章
 * [Nginx and PHP-FPM Configuration and Optimizing Tips and Tricks](https://www.if-not-true-then-false.com/2011/nginx-and-php-fpm-configuration-and-optimizing-tips-and-tricks/)
 * [Nginx Caching](https://serversforhackers.com/nginx-caching)
+* [LTMP手动编译安装以及全自动化部署实践](https://segmentfault.com/a/1190000003051205)
